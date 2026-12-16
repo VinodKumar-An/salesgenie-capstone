@@ -1,0 +1,79 @@
+"id","from","subject","body"
+"T1","john@corp.com","","I need a standing desk under $800 for my home office, dark walnut finish. Email: john@corp.com"
+"T2","","","Hi, I need furniture."
+"T3","procurement@bigco.com","","Looking for 10 ergonomic office chairs for our new office, budget $5000 total. Need them by end of month. Contact: procurement@bigco.com"
+"T4","","","What colors does the oak desk come in?"
+"T5","","","We're comparing your standing desks with IKEA's. What makes yours better?"
+"T6","","","I want to buy something nice for under $50."
+"T7","","","asdfjkl; spam spam buy now click here!!!"
+"T8","admin@lawfirm.com","","I need a conference table for 12 people. Budget is $3000. We are a law firm downtown. Email: admin@lawfirm.com"
+"T9","","","furniture please"
+"T10","","","Do you have the Walnut Executive Desk in stock? I saw it listed as out of stock on your website."
+"E01","john.martinez@techcorp.com","Standing desk inquiry","Hi there,
+
+I'm looking for a standing desk for my home office. Ideally something in dark walnut finish, adjustable height, and under $800. I work from home full-time so quality matters. Do you have anything that fits?
+
+Thanks,
+John Martinez
+Director of Engineering, TechCorp"
+"E02","random123@gmail.com","furniture","Hi, I need furniture."
+"E03","procurement@bigcorp.com","Bulk order - Ergonomic office chairs","Hello,
+
+We are setting up a new office space and need 10 ergonomic office chairs. Our total budget is $5,000 (so approximately $500 per chair). We need them delivered by end of this month.
+
+Please send us options with pricing and availability.
+
+Best regards,
+Maria Chen
+Procurement Manager, BigCorp Industries"
+"E04","curious.customer@email.com","Quick question about the oak desk","What colors does the Oak Executive Desk come in? I saw it online but couldn't find color options.
+
+Thanks"
+"E05","sarah.k@startupventures.io","Comparing standing desks","Hi,
+
+We're evaluating standing desks for our team of 15. Currently comparing your products with IKEA's BEKANT series. What makes your standing desks different or better? Any bulk discount for 15+ units?
+
+Sarah Kim
+Operations Lead, Startup Ventures"
+"E06","budget.shopper@email.com","Gift idea","I want to buy something nice as a desk accessory gift for my colleague. Budget is around $40-50. Do you have anything in that range?"
+"E07","xk39spam@bot.net","URGENT CLICK NOW BUY CHEAP","asdfjkl; spam spam buy now click here!!! FREE FURNITURE CLICK LINK www.totallynotascam.xyz LIMITED TIME OFFER ACT NOW"
+"E08","admin@downtownlawfirm.com","Conference table for boardroom","Hello,
+
+We are a law firm in the downtown area looking for a conference table that seats 12 people comfortably. Our budget is $3,000. We need something that looks professional and durable for daily use in our boardroom.
+
+Please send options.
+
+Thank you,
+James Wright
+Office Administrator
+Downtown Law Partners LLP"
+"E09","someone@email.com","","furniture please"
+"E10","david.r@designstudio.co","Walnut Executive Desk availability","Hi,
+
+I was browsing your website and noticed the Walnut Executive Desk is listed as out of stock. Is that accurate? When do you expect it to be back? I've been wanting to order one for weeks.
+
+David Rodriguez
+Creative Director, Design Studio Co."
+"E11","jessica.wong@enterprise.com","Office furniture package","Hi team,
+
+We're furnishing a new floor in our building - about 30 workstations. We need:
+- 30 adjustable standing desks (budget: $700 each)
+- 30 ergonomic task chairs (budget: $400 each)
+- 5 small meeting tables for huddle rooms (budget: $600 each)
+
+Total budget is approximately $36,000. We're on a 6-week timeline.
+
+Can you put together a proposal?
+
+Jessica Wong
+Facilities Manager, Enterprise Solutions Inc.
+Account: ENT-4401"
+"E12","angry.customer@email.com","TERRIBLE EXPERIENCE","Your delivery was 3 weeks late and the desk arrived with a scratch on the surface. I want a replacement or a full refund. Order #ORD-88291. This is unacceptable.
+
+Mike Thompson"
+"E13","intern@smallbiz.com","hey","do u have chairs? how much?"
+"E14","cfo@growthco.com","RE: Annual furniture budget planning","Following up on our call last week. We're allocating $50,000 for office furniture across 3 locations next quarter. Can someone from your enterprise team reach out to discuss volume pricing and delivery coordination?
+
+Robert Chen, CFO
+GrowthCo Industries"
+"E15","competitor.spy@rival.com","Price matching request","I noticed your Ergonomic Pro Chair is listed at $449. HermanMiller sells a similar chair for $395. Will you match their price? I'll buy 5 if you can beat their price."
